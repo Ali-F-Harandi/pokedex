@@ -1,0 +1,95 @@
+/* Landing page — the generation catalogue. Uses the same device frame as the
+   dex pages (core.css) with a neutral "home" theme of its own. */
+
+body.theme-home {
+  --body-a: #6a63d6; --body-b: #3f3aa6; --body-c: #26226c; --body-edge: #151340;
+  --page-a: #2c2a5c; --page-b: #3a2752; --page-bg: #17162b;
+  --accent: #d84438; --accent-deep: #8e2620;
+  --scr-bg: #9bbc0f; --scr-bg2: #8bac0f; --scr-hi: #b6d24a;
+  --scr-ink: #0f380f; --scr-ink2: #306230; --scr-line: #306230;
+}
+
+.home-intro {
+  margin: 0 0 12px;
+  font-family: var(--font-fa-pixel);
+  font-size: 16px;
+  line-height: 1.8;
+}
+html[lang="en"] .home-intro { font-family: var(--font-en-pixel); font-size: 10px; line-height: 2; }
+
+.gen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.gen-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--scr-bg);
+  color: var(--scr-ink);
+  border: 2px solid var(--scr-line);
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: start;
+}
+.gen-card:hover { background: var(--scr-hi); border-color: var(--scr-ink); }
+.gen-card.is-soon { cursor: default; opacity: .65; }
+.gen-card.is-soon:hover { background: var(--scr-bg); border-color: var(--scr-line); }
+
+.gen-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.gen-no {
+  font-family: var(--font-en-pixel);
+  font-size: 11px;
+  direction: ltr;
+  padding: 3px 7px;
+  background: var(--scr-ink);
+  color: var(--scr-bg);
+  border-radius: 4px;
+}
+.gen-name { font-family: var(--font-fa-pixel); font-size: 22px; }
+html[lang="en"] .gen-name { font-family: var(--font-en-pixel); font-size: 13px; }
+.gen-count { margin-inline-start: auto; font-family: var(--font-fa-pixel); font-size: 15px; }
+html[lang="en"] .gen-count { font-family: var(--font-en-pixel); font-size: 9px; }
+
+.gen-sprites {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  background: var(--scr-bg2);
+  border: 2px solid var(--scr-line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.gen-sprites span { width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; overflow: hidden; flex: none; }
+.gen-sprites img { image-rendering: pixelated; width: 56px; height: 56px; }
+
+.gen-games { display: flex; flex-wrap: wrap; gap: 6px; }
+.gen-game {
+  padding: 2px 8px;
+  background: var(--scr-bg2);
+  border: 2px solid var(--scr-line);
+  border-radius: 999px;
+  font-family: var(--font-fa-pixel);
+  font-size: 13px;
+}
+html[lang="en"] .gen-game { font-family: var(--font-en-pixel); font-size: 8px; padding: 5px 8px; }
+
+.gen-desc { font-size: 14px; line-height: 1.8; opacity: .92; }
+.gen-go {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 6px 14px;
+  background: var(--scr-ink);
+  color: var(--scr-bg);
+  border-radius: 6px;
+  font-family: var(--font-fa-pixel);
+  font-size: 15px;
+}
+html[lang="en"] .gen-go { font-family: var(--font-en-pixel); font-size: 9px; padding: 8px 12px; }
+
+.home-foot { margin-top: 12px; font-size: 13px; line-height: 1.8; opacity: .9; }

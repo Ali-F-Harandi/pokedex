@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Per-game themes. Every theme re-skins the device shell, the LCD palette and
+   the accent colour; the layout itself never changes.
+   ========================================================================== */
+
+/* ------------------------------------------------------- Generation I (DMG) */
+body.theme-red {
+  --body-a: #d8453f; --body-b: #b3242a; --body-c: #7c1317; --body-edge: #5c0d11;
+  --page-a: #3b3f63; --page-b: #4a2a4f; --page-bg: #1e2033;
+  --accent: #d84438; --accent-deep: #8e2620;
+  --scr-bg: #9bbc0f; --scr-bg2: #8bac0f; --scr-hi: #b6d24a;
+  --scr-ink: #0f380f; --scr-ink2: #306230; --scr-line: #306230;
+}
+body.theme-blue {
+  --body-a: #4f86e0; --body-b: #2b5cb8; --body-c: #173b80; --body-edge: #0d2553;
+  --page-a: #23325c; --page-b: #2c2b52; --page-bg: #171c30;
+  --accent: #2b5cb8; --accent-deep: #173b80;
+  --scr-bg: #9bbc0f; --scr-bg2: #8bac0f; --scr-hi: #b6d24a;
+  --scr-ink: #0f380f; --scr-ink2: #306230; --scr-line: #306230;
+}
+body.theme-green {
+  --body-a: #48b877; --body-b: #1f8349; --body-c: #115630; --body-edge: #083a1f;
+  --page-a: #1f4a3a; --page-b: #2a3b2c; --page-bg: #13201c;
+  --accent: #1f8349; --accent-deep: #115630;
+  --scr-bg: #a2c42c; --scr-bg2: #90b022; --scr-hi: #c0dc56;
+  --scr-ink: #12380f; --scr-ink2: #356b2a; --scr-line: #356b2a;
+}
+body.theme-yellow {
+  --body-a: #f7cf45; --body-b: #e0a91b; --body-c: #a87608; --body-edge: #6f4c02;
+  --page-a: #5a4a1e; --page-b: #4a3520; --page-bg: #241f14;
+  --accent: #d8422f; --accent-deep: #96261a;
+  --scr-bg: #f6f1cf; --scr-bg2: #ece5b8; --scr-hi: #fffbe2;
+  --scr-ink: #2a2a1c; --scr-ink2: #6b6a4a; --scr-line: #a59f70;
+}
+
+/* ------------------------------------------- Generation II (Game Boy Color) */
+body.theme-gold {
+  --body-a: #f0c558; --body-b: #c98f1e; --body-c: #8a5c0c; --body-edge: #5c3c05;
+  --page-a: #5c471c; --page-b: #4a3418; --page-bg: #231c12;
+  --accent: #c8860f; --accent-deep: #8a5c0c;
+  --scr-bg: #f7edd0; --scr-bg2: #eee0b4; --scr-hi: #fff8e2;
+  --scr-ink: #3a2a0c; --scr-ink2: #7a5c1c; --scr-line: #c2a45c;
+}
+body.theme-silver {
+  --body-a: #e4eaef; --body-b: #aab6c0; --body-c: #6f7c88; --body-edge: #434d57;
+  --page-a: #2c3a48; --page-b: #30343f; --page-bg: #171c22;
+  --accent: #4b6b8a; --accent-deep: #2f4a63;
+  --scr-bg: #eef3f6; --scr-bg2: #dfe7ec; --scr-hi: #ffffff;
+  --scr-ink: #1d2a33; --scr-ink2: #4c6272; --scr-line: #9fb2bf;
+}
+body.theme-crystal {
+  --body-a: #7fd0f5; --body-b: #2f8fc8; --body-c: #155a86; --body-edge: #0b3a59;
+  --page-a: #1c4660; --page-b: #2b2f5c; --page-bg: #121a26;
+  --accent: #1f7fb5; --accent-deep: #155a86;
+  --scr-bg: #eaf6fb; --scr-bg2: #d6ebf5; --scr-hi: #ffffff;
+  --scr-ink: #12303d; --scr-ink2: #2f6c85; --scr-line: #8fbdd1;
+}

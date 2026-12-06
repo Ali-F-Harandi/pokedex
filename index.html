@@ -1,125 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pokédex Project — Classic Pokémon Dexes, Game by Game</title>
-<meta name="description" content="A growing collection of offline, in-game-style Pokédexes — one for each Pokémon generation (paired versions share one). Bilingual EN/FA. Currently available: Generation I (Red · Blue · Green · Yellow), Generation II (Gold · Silver · Crystal) and Generation III (Ruby · Sapphire · Emerald · FireRed · LeafGreen).">
-<link rel="icon" href="assets/img/favicon.png">
-<link rel="stylesheet" href="assets/css/landing.css">
+<title>پوکیدکس | Pokédex</title>
+<meta name="description" content="پوکیدکس دوزبانه و آفلاین: کاتالوگ نسل‌ها با تم، اسپرایت و متن‌های مخصوص هر بازی.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/core.css">
+<link rel="stylesheet" href="css/landing.css">
 </head>
-</head>
-<body>
-
-<header>
-  <div class="hwrap">
-    <img class="ball" src="assets/img/favicon.png" alt="">
-    <span class="wordmark" data-i18n="brand">POK&eacute;DEX PROJECT</span>
-    <span class="chip-ver" data-i18n="brand_sub">ONE DEX PER GAME</span>
-    <span class="hspace"></span>
-    <button class="hbtn" id="langBtn">فارسی</button>
-  </div>
-</header>
-
-<main class="wrap">
-
-  <!-- ===== hero ===== -->
-  <section class="hero">
-    <img class="logo-big" src="assets/img/favicon.png" alt="">
-    <h1 data-i18n-html="hero_title">THE POK&eacute;DEX <span class="accent">PROJECT</span></h1>
-    <p data-i18n="hero_sub">A growing collection of offline, in-game-style Pok&eacute;dexes &mdash; one for each Pok&eacute;mon game, with the look, data and sprites of its own era. Pick a game and start exploring.</p>
-    <div class="facts">
-      <span class="fact" data-i18n-html="fact1"><b>386</b> Pok&eacute;mon available</span>
-      <span class="fact" data-i18n-html="fact2"><b>2</b> languages &middot; EN / FA</span>
-      <span class="fact" data-i18n-html="fact3"><b>100%</b> offline &middot; static site</span>
-      <span class="fact" data-i18n-html="fact4"><b>19</b> games planned</span>
+<body class="theme-home">
+<main class="device">
+  <header class="device-head">
+    <div class="lens" aria-hidden="true"></div>
+    <div class="brand">
+      <h1 id="title"></h1>
+      <p id="subtitle"></p>
     </div>
+    <div class="leds" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <section class="screen">
+    <p class="home-intro" id="intro"></p>
+    <div class="gen-grid" id="gens"></div>
+    <p class="home-foot" id="footNote"></p>
   </section>
 
-  <!-- ===== featured: available now (ordered by generation) ===== -->
-  <section class="featured">
-    <div class="fcard rb">
-      <div class="fspr"><img src="assets/img/featured-redblue.png" alt="Charizard" draggable="false"></div>
-      <div class="finfo">
-        <span class="fkick" data-i18n="featured2_kick">&#9679; AVAILABLE NOW</span>
-        <h2 data-i18n="featured2_title">GENERATION I &mdash; RED &middot; BLUE &middot; GREEN &middot; YELLOW</h2>
-        <div class="fdesc" data-i18n="featured2_desc">All four Gen-1 games in one dex: switch the GAME chips between Pokémon Red, Blue, the Japan-only 1996 Green and Yellow — each with its own theme, its own sprites (Game Boy mono DMG/Pocket + colorized sets, front &amp; back) and its own dex texts, with every entry readable in either the Red/Blue or the Yellow wording. Moves and learnsets follow the selected game, and the Item Dex and the Location Dex (every Kanto location with per-game encounter tables) plus a HOW TO CATCH section on every Pokémon round it off — authentic cries and the same structure as the Emerald dex.</div>
-        <div class="fmeta">
-          <span class="fm" data-i18n="fm5">Four game themes in one page</span>
-          <span class="fm" data-i18n="fm6">Every Gen-1 sprite set + back sprites</span>
-          <span class="fm" data-i18n="fm7">R/B and Yellow texts, selectable</span>
-          <span class="fm" data-i18n="fm8">Moves + Item &amp; Location Dex per game</span>
-        </div>
-      </div>
-      <a class="playbtn" href="gen1.html" data-i18n="play">&#9654; OPEN DEX</a>
+  <footer class="device-controls">
+    <div class="dpad"></div>
+    <div class="toggles">
+      <button id="langBtn" class="btn" type="button"></button>
     </div>
-    <div class="fcard gs">
-      <div class="fspr"><img src="assets/img/featured-crystal.png" alt="Suicune" draggable="false"></div>
-      <div class="finfo">
-        <span class="fkick" data-i18n="featured4_kick">&#9679; AVAILABLE NOW</span>
-        <h2 data-i18n="featured4_title">GENERATION II &mdash; GOLD &middot; SILVER &middot; CRYSTAL</h2>
-        <div class="fdesc" data-i18n="featured4_desc">All three Gen-2 games in one dex, one console generation later: switch the GAME chips between Pokémon Gold, Silver and Crystal — each with its own theme, its own GBC sprites (front &amp; back) and its own dex texts, readable in the Gold, Silver or Crystal wording. Gen 2&rsquo;s own additions are all here: shiny variants on every set (introduced in this very generation), the series&rsquo; first animated battle sprites on the Crystal set, Dark and Steel types with authentic Gen-2 type mechanics, and a Game Boy Color shell for the whole dex — authentic cries and the same structure as the Gen-1 dex.</div>
-        <div class="fmeta">
-          <span class="fm" data-i18n="fm13">Three game themes in one page</span>
-          <span class="fm" data-i18n="fm14">Gold + Silver + Crystal sprites (+ Shiny + back)</span>
-          <span class="fm" data-i18n="fm15">Animated battle sprites — a series first</span>
-          <span class="fm" data-i18n="fm16">Game Boy Color shell, same structure as Gen 1</span>
-        </div>
-      </div>
-      <a class="playbtn" href="gen2.html" data-i18n="play">&#9654; OPEN DEX</a>
-    </div>
-    <div class="fcard em">
-      <div class="fspr"><img src="assets/img/featured-emerald.png" alt="Rayquaza" draggable="false"></div>
-      <div class="finfo">
-        <span class="fkick" data-i18n="featured_kick">&#9679; AVAILABLE NOW</span>
-        <h2 data-i18n="featured_title">GENERATION III &mdash; RUBY &middot; SAPPHIRE &middot; EMERALD &middot; FIRERED &middot; LEAFGREEN</h2>
-        <div class="fdesc" data-i18n="featured_desc">All five Gen-3 games in one dex, on the Game Boy Advance: switch the GAME chips between Pok&eacute;mon Ruby, Sapphire, Emerald, FireRed and LeafGreen &mdash; each with its own theme, its own GBA sprites (front &amp; back, shiny on every set) and its own dex texts, readable in the R/S, Emerald, FireRed or LeafGreen wording. Gen 3&rsquo;s own signatures are era-true: abilities with no hidden slots (they did not exist yet), Deoxys whose forme, stats and sprite change with the cartridge &mdash; Normal on R/S, Attack on FireRed, Defense on LeafGreen, Speed on Emerald &mdash; and Emerald&rsquo;s animated battle sprites on the ANIM chip. Authentic cries and the same structure as the Gen-1/Gen-2 dexes.</div>
-        <div class="fmeta">
-          <span class="fm" data-i18n="fm1">Five game themes in one page</span>
-          <span class="fm" data-i18n="fm2">R/S + Emerald + FRLG sprite banks (+ Shiny + back)</span>
-          <span class="fm" data-i18n="fm3">Emerald&rsquo;s animated battle sprites</span>
-          <span class="fm" data-i18n="fm4">Deoxys: per-cartridge formes, like the real games</span>
-        </div>
-      </div>
-      <a class="playbtn" href="gen3.html" data-i18n="play">&#9654; OPEN DEX</a>
-    </div>
-  </section>
-
-  <!-- ===== all games ===== -->
-  <section class="sec" id="games">
-    <div class="sec-h">
-      <span class="st" data-i18n="games_t">GAME CATALOG</span>
-      <span class="ss" data-i18n="games_s">Every Pok&eacute;mon game gets its own dex &mdash; its own style, data and sprites.</span>
-      <span class="cnt" data-i18n="games_cnt">3 / 19 RELEASED</span>
-    </div>
-    <div id="gens"></div>
-  </section>
-
-  <!-- ===== roadmap ===== -->
-  <section class="sec">
-    <div class="sec-h">
-      <span class="st" data-i18n="roadmap_t">ROADMAP</span>
-    </div>
-    <div class="roadmap">
-      <p data-i18n="roadmap_p1">This project grows game by game. Each new Pok&eacute;dex is rebuilt to match its own game &mdash; the UI style of that era, the regional dex of that version, the sprites and entry texts of that release. Emerald was the first one; every generation follows.</p>
-      <div class="steps">
-        <div class="step"><div class="n">STEP 1 &#10003;</div><div class="t" data-i18n="step1_t">Emerald (Gen 3)</div><div class="d" data-i18n="step1_d">The in-game Emerald dex for all 386 Pok&eacute;mon of Gens I-III &mdash; live now.</div></div>
-        <div class="step"><div class="n">STEP 2 &#10003;</div><div class="t" data-i18n="step2_t">Red &amp; Blue (Gen 1)</div><div class="d" data-i18n="step2_d">The in-game Red/Blue Pok&eacute;dex for all 151 Kanto Pok&eacute;mon &mdash; live now.</div></div>
-        <div class="step"><div class="n">STEP 3 &#10003;</div><div class="t" data-i18n="step3_t">Generation II (Gold · Silver · Crystal)</div><div class="d" data-i18n="step3_d">All three Gen-2 games in one Game Boy Color-styled dex — every game's own sprites, texts and theme, shiny variants and the series' first animated sprites — live now.</div></div>
-        <div class="step"><div class="n">STEP 4 &#10003;</div><div class="t" data-i18n="step3b_t">Generation III (Ruby · Sapphire · Emerald · FireRed · LeafGreen)</div><div class="d" data-i18n="step3b_d">All five Gen-3 games in one Game Boy Advance-styled dex — every game's own sprites, texts and theme, era-true abilities, the cartridge-bound Deoxys formes and Emerald's animated sprites — live now.</div></div>
-        <div class="step"><div class="n">STEP 5</div><div class="t" data-i18n="step4_t">Next games</div><div class="d" data-i18n="step4_d">Diamond/Pearl and more &mdash; one dex per generation, each faithful to its original look.</div></div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="pix">POK&eacute;DEX PROJECT</div>
-    <div data-i18n="foot1">Fan-made, non-commercial project. Pok&eacute;mon &copy; Nintendo / Creatures Inc. / GAME FREAK inc.</div>
-    <div data-i18n="foot2">No game assets are redistributed; sprites are rendered from open data via PokeAPI. Pages run 100% offline.</div>
   </footer>
-
 </main>
-
-<script src="assets/js/landing.js"></script>
+<script src="js/landing.js"></script>
 </body>
 </html>
